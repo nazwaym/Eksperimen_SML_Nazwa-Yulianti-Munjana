@@ -1,0 +1,12 @@
+Repository Eksperimen SML - Nazwa Yulianti Munjana
+==================================================
+
+Link GitHub Repository:
+https://github.com/<username>/Eksperimen_SML_Nazwa-Yulianti-Munjana
+
+Deskripsi:
+Repository ini berisi eksperimen Machine Learning menggunakan Titanic Dataset.
+Meliputi tahapan data loading, EDA, preprocessing, otomatisasi, dan CI/CD workflow.
+
+Dataset: Titanic Dataset (Kaggle)
+Task: Binary Classification (Survived: 0/1)
